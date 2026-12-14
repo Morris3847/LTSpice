@@ -1,0 +1,11 @@
+* Tarea 3 - Problema 3a: Rab con fuente de 1 V entre a y b (Rab = 1/I)
+* Autor: Mauricio Ramírez de la Rosa
+V1 a 0 1
+R1 a N001 10
+R2 a N001 40
+R3 a N001 20
+R4 a N001 30
+R5 N001 N002 5
+R6 N002 0 50
+.op
+.end

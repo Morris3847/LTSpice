@@ -1,0 +1,9 @@
+* Tarea 9 - Problema 3 (Thevenin; Vo = V(l)-V(a)) - terminales a-b en CORTO (0 V): Isc = I(Vsc)
+* Autor: Mauricio Ramírez de la Rosa
+V1 l 0 70
+R1 l a 10k
+R2 a N001 20k
+E1 N001 0 l a 4
+Vsc a 0 0
+.op
+.end

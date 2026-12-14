@@ -1,0 +1,9 @@
+* Tarea 2 - Problema 6: v e ix (fuente dependiente 3ix = H)
+* Autor: Mauricio Ramírez de la Rosa
+V1 l 0 10
+R1 l t 12
+V2 t 0 4
+V3 t N001 16
+H1 N001 0 V2 3
+.op
+.end

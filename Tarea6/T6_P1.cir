@@ -1,0 +1,11 @@
+* Tarea 6 - Problema 1: red puente, io (analisis de lazo)
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 0 56
+R1 N001 N002 2k
+R2 N002 N003 6k
+R3 N003 0 4k
+R4 N002 N004 6k
+R5 N004 0 4k
+R6 N003 N004 2k
+.op
+.end

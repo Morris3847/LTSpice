@@ -1,0 +1,9 @@
+* Tarea 7 - Problema 1: circuito transformado (Vo/3 || 3 ohm  ->  Vo en serie con 3 ohm)
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 0 8
+R1 N001 x 1
+R2 x n 4
+R3 n N002 3
+E1 0 N002 x n 1
+.op
+.end

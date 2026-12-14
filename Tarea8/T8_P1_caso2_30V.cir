@@ -1,0 +1,11 @@
+* Tarea 8 - Problema 1, caso 2: solo la fuente de 30 V (6 A -> 0 A = abierto)
+* Autor: Mauricio Ramírez de la Rosa
+I1 0 n1 0
+R1 n1 0 40
+Vio n1 N001 0
+R2 N001 n2 10
+F1 0 n2 Vio 4
+R3 n2 N002 20
+V1 0 N002 30
+.op
+.end

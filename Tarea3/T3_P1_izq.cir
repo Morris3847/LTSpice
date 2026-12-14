@@ -1,0 +1,9 @@
+* Tarea 3 - Problema 1 (izq.): Req con fuente de 1 V entre las terminales (Req = 1/I)
+* Autor: Mauricio Ramírez de la Rosa
+V1 a 0 1
+R1 a N001 2k
+R2 N001 a 1k
+R3 a 0 1k
+R4 N001 0 2k
+.op
+.end

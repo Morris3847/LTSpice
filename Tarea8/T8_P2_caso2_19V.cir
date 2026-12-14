@@ -1,0 +1,12 @@
+* Tarea 8 - Problema 2, caso 2: solo 19 V
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 0 0
+R1 N001 a 6
+R2 a b 5
+R3 b N002 4
+R4 a 0 3
+R5 b 0 12
+V2 N002 0 19
+I1 b a 0
+.op
+.end

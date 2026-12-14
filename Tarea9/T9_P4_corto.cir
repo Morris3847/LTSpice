@@ -1,0 +1,10 @@
+* Tarea 9 - Problema 4 (Norton, dependiente 10io) - terminales a-b en CORTO (0 V): Isc = I(Vsc)
+* Autor: Mauricio Ramírez de la Rosa
+I1 0 N001 2
+Vio N001 N002 0
+R1 N002 0 4
+H1 N001 N003 Vio 10
+R2 N003 N004 2
+Vsc N004 0 0
+.op
+.end

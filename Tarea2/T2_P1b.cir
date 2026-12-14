@@ -1,0 +1,6 @@
+* Tarea 2 - Problema 1b: interruptor en la posicion 2 (resistencia de 250 ohm conectada)
+* Autor: Mauricio Ramírez de la Rosa
+V1 a 0 40
+R1 a 0 250
+.op
+.end

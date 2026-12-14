@@ -1,0 +1,11 @@
+* Tarea 5 - Problema 4: analisis nodal con fuente dependiente 2i
+* Autor: Mauricio Ramírez de la Rosa
+V1 v1 v3 12
+H1 v1 v2 Vi 2
+R1 v2 v3 2
+R2 v1 0 4
+R3 v2 0 1
+Vi v3 N001 0
+R4 N001 0 4
+.op
+.end

@@ -1,0 +1,11 @@
+* Tarea 6 - Problema 3: vo e io con fuente dependiente 2io (F)
+* Autor: Mauricio Ramírez de la Rosa
+R1 N001 N002 3
+R2 N001 vo 1
+R3 vo N002 2
+Vio N001 N003 0
+R4 N003 0 2
+F1 0 vo Vio 2
+V1 N002 0 27
+.op
+.end

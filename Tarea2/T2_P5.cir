@@ -1,0 +1,10 @@
+* Tarea 2 - Problema 5: v1, v2, v3 (R = 10 ohm c/u; los valores no vienen en la figura y no afectan)
+* Autor: Mauricio Ramírez de la Rosa
+V1 tl 0 24
+R1 tl tr 10
+R2 0 tr 10
+R3 tr bm 10
+V3 bm 0 12
+V2 tr bm 10
+.op
+.end

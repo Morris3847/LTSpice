@@ -1,0 +1,6 @@
+* Tarea 2 - Problema 1a: interruptor en la posicion 1 (resistencia de 100 ohm conectada)
+* Autor: Mauricio Ramírez de la Rosa
+V1 a 0 40
+R1 a 0 100
+.op
+.end

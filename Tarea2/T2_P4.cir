@@ -1,0 +1,11 @@
+* Tarea 2 - Problema 4: V1 y V2 (cajas desconocidas = fuente de 0 A, tension libre)
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 0 40
+V2 N002 N001 50
+V3 N002 v1 20
+Iv2 v1 v3 0
+V4 N002 v3 30
+Iv1 v1 0 0
+Iv3 v3 0 0
+.op
+.end

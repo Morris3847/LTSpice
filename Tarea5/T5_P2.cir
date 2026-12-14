@@ -1,0 +1,11 @@
+* Tarea 5 - Problema 2: corrientes i1..i4 (fuente superior 2 A segun la figura)
+* Autor: Mauricio Ramírez de la Rosa
+I1 0 N001 6
+I2 N002 N001 2
+I3 0 N002 2
+R1 N001 0 20
+R2 N001 0 10
+R3 N002 0 40
+R4 N002 0 40
+.op
+.end

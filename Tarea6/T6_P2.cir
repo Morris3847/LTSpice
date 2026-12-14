@@ -1,0 +1,12 @@
+* Tarea 6 - Problema 2: vab e io (analisis de lazos)
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 N002 80
+V2 N002 0 80
+R1 N001 a 20
+R2 N002 N003 20
+R3 0 b 20
+R4 a N003 30
+R5 N003 b 30
+R6 a b 30
+.op
+.end

@@ -1,0 +1,10 @@
+* Tarea 9 - Problema 2 (Thevenin) - terminales a-b ABIERTAS: Voc = V(a)
+* Autor: Mauricio Ramírez de la Rosa
+I1 a N001 3
+R1 N001 N002 10
+R2 N002 a 16
+R3 N001 N003 10
+V1 N003 0 24
+R4 N002 0 5
+.op
+.end

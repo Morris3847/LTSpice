@@ -1,0 +1,11 @@
+* Tarea 7 - Problema 2: transformado (50V+10 -> 5A||10 ;  40V+20 -> 2A||20)
+* Autor: Mauricio Ramírez de la Rosa
+I1 0 a 5
+R1 a 0 10
+R2 a 0 40
+R3 a b 12
+I2 0 b 8
+I3 0 b 2
+R4 b 0 20
+.op
+.end

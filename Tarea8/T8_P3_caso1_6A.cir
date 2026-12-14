@@ -1,0 +1,10 @@
+* Tarea 8 - Problema 3, caso 1: solo 6 A (4 A -> 0 A)
+* Autor: Mauricio Ramírez de la Rosa
+Vix vx N001 0
+R1 N001 N002 2
+I1 N002 vx 6
+I2 0 vx 0
+R2 vx 0 8
+H1 0 N002 Vix 4
+.op
+.end

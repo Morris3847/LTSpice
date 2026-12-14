@@ -1,0 +1,11 @@
+* Tarea 5 - Problema 1: Halle Io (dependiente 2Io = F)
+* Autor: Mauricio Ramírez de la Rosa
+R1 a c 1
+I1 a b 4
+F1 b c Vio 2
+Vio a N001 0
+R2 N001 0 8
+R3 b 0 2
+R4 c 0 4
+.op
+.end

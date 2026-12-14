@@ -1,0 +1,11 @@
+* Tarea 7 - Problema 2: circuito original, vx = V(a)-V(b)
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 0 50
+R1 N001 a 10
+R2 a 0 40
+R3 a b 12
+I1 0 b 8
+R4 b N002 20
+V2 N002 0 40
+.op
+.end

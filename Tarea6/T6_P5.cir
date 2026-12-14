@@ -1,0 +1,8 @@
+* Tarea 6 - Problema 5: R, V1 y V2 con io = 15 mA (R = 6k)
+* Autor: Mauricio Ramírez de la Rosa
+V1 t 0 90
+R1 t m 6k
+R2 t m 3k
+R3 m 0 4k
+.op
+.end

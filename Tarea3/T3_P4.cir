@@ -1,0 +1,14 @@
+* Tarea 3 - Problema 4: corriente I
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 0 80
+R1 N001 N002 12
+R2 N002 N003 20
+R3 N002 N003 5
+R4 N003 N004 15
+R5 N003 N004 15
+R6 N003 N004 15
+R7 N004 N005 5
+R8 0 N005 24
+R9 0 N005 8
+.op
+.end

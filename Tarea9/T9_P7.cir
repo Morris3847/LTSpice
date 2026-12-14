@@ -1,0 +1,10 @@
+* Tarea 9 - Problema 7: puente, R de carga = 10.8333 ohm (P = (V(l)-V(rn))^2 / R)
+* Autor: Mauricio Ramírez de la Rosa
+V1 N001 0 60
+R1 N001 l 10
+R2 N001 rn 25
+R3 l 0 20
+R4 rn 0 5
+R5 l rn 10.8333
+.op
+.end
