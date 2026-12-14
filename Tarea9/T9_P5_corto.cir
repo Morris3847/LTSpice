@@ -1,5 +1,4 @@
-* Tarea 9 - Problema 5 (Thevenin transistorizado) - terminales a-b en CORTO (0 V): Isc = I(Vsc)
-* Autor: Mauricio Ramírez de la Rosa
+
 V1 N001 0 6
 R1 N001 N002 3k
 Vio N002 0 0

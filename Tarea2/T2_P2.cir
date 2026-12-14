@@ -1,5 +1,4 @@
-* Tarea 2 - Problema 2: ramas, nodos y lazos (circuito con 12 V, 1, 4, 8, 5 ohm y 2 A)
-* Autor: Mauricio Ramírez de la Rosa
+
 V1 N001 0 12
 R1 N001 a 1
 R2 a b 4

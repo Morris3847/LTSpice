@@ -1,5 +1,4 @@
-* Tarea 8 - Problema 2: circuito completo (12 V, 19 V y 2 A); vo = V(a)-V(b)
-* Autor: Mauricio Ramírez de la Rosa
+
 V1 N001 0 12
 R1 N001 a 6
 R2 a b 5

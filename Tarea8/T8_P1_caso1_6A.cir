@@ -1,5 +1,4 @@
-* Tarea 8 - Problema 1, caso 1: solo la fuente de 6 A (30 V -> 0 V = corto)
-* Autor: Mauricio Ramírez de la Rosa
+
 I1 0 n1 6
 R1 n1 0 40
 Vio n1 N001 0

@@ -1,5 +1,4 @@
-* Tarea 5 - Problema 5: tensiones de nodo con fuente dependiente 4io
-* Autor: Mauricio Ramírez de la Rosa
+
 I1 v1 v3 3
 Vio v1 N001 0
 R1 N001 v3 10

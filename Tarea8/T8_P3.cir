@@ -1,5 +1,4 @@
-* Tarea 8 - Problema 3: circuito completo (6 A y 4 A); vx = V(vx)
-* Autor: Mauricio Ramírez de la Rosa
+
 Vix vx N001 0
 R1 N001 N002 2
 I1 N002 vx 6

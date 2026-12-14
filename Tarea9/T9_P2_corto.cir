@@ -1,5 +1,4 @@
-* Tarea 9 - Problema 2 (Thevenin) - terminales a-b en CORTO (0 V): Isc = I(Vsc)
-* Autor: Mauricio Ramírez de la Rosa
+
 I1 N001 N002 3
 R1 N002 N003 10
 R2 N003 N001 16
